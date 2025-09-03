@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ASPNet Project\\DI_Service_Lifetime\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{902BE91C-59FA-4D26-9492-A39AD1742AD0}|DI_Service_Lifetime\\DI_Service_Lifetime.csproj|d:\\aspnet project\\di_service_lifetime\\di_service_lifetime\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{902BE91C-59FA-4D26-9492-A39AD1742AD0}|DI_Service_Lifetime\\DI_Service_Lifetime.csproj|solutionrelative:di_service_lifetime\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{902BE91C-59FA-4D26-9492-A39AD1742AD0}|DI_Service_Lifetime\\DI_Service_Lifetime.csproj|d:\\aspnet project\\di_service_lifetime\\di_service_lifetime\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{902BE91C-59FA-4D26-9492-A39AD1742AD0}|DI_Service_Lifetime\\DI_Service_Lifetime.csproj|solutionrelative:di_service_lifetime\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{902BE91C-59FA-4D26-9492-A39AD1742AD0}|DI_Service_Lifetime\\DI_Service_Lifetime.csproj|d:\\aspnet project\\di_service_lifetime\\di_service_lifetime\\services\\iscopedguidservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{902BE91C-59FA-4D26-9492-A39AD1742AD0}|DI_Service_Lifetime\\DI_Service_Lifetime.csproj|solutionrelative:di_service_lifetime\\services\\iscopedguidservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{902BE91C-59FA-4D26-9492-A39AD1742AD0}|DI_Service_Lifetime\\DI_Service_Lifetime.csproj|d:\\aspnet project\\di_service_lifetime\\di_service_lifetime\\services\\transientguidservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{902BE91C-59FA-4D26-9492-A39AD1742AD0}|DI_Service_Lifetime\\DI_Service_Lifetime.csproj|solutionrelative:di_service_lifetime\\services\\transientguidservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{902BE91C-59FA-4D26-9492-A39AD1742AD0}|DI_Service_Lifetime\\DI_Service_Lifetime.csproj|d:\\aspnet project\\di_service_lifetime\\di_service_lifetime\\services\\itransientguidservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{902BE91C-59FA-4D26-9492-A39AD1742AD0}|DI_Service_Lifetime\\DI_Service_Lifetime.csproj|solutionrelative:di_service_lifetime\\services\\itransientguidservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{902BE91C-59FA-4D26-9492-A39AD1742AD0}|DI_Service_Lifetime\\DI_Service_Lifetime.csproj|d:\\aspnet project\\di_service_lifetime\\di_service_lifetime\\services\\scopedguidservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{902BE91C-59FA-4D26-9492-A39AD1742AD0}|DI_Service_Lifetime\\DI_Service_Lifetime.csproj|solutionrelative:di_service_lifetime\\services\\scopedguidservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{902BE91C-59FA-4D26-9492-A39AD1742AD0}|DI_Service_Lifetime\\DI_Service_Lifetime.csproj|d:\\aspnet project\\di_service_lifetime\\di_service_lifetime\\services\\singletonguidservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{902BE91C-59FA-4D26-9492-A39AD1742AD0}|DI_Service_Lifetime\\DI_Service_Lifetime.csproj|solutionrelative:di_service_lifetime\\services\\singletonguidservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{902BE91C-59FA-4D26-9492-A39AD1742AD0}|DI_Service_Lifetime\\DI_Service_Lifetime.csproj|d:\\aspnet project\\di_service_lifetime\\di_service_lifetime\\services\\isingletonguidservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{902BE91C-59FA-4D26-9492-A39AD1742AD0}|DI_Service_Lifetime\\DI_Service_Lifetime.csproj|solutionrelative:di_service_lifetime\\services\\isingletonguidservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\ASPNet Project\\DI_Service_Lifetime\\DI_Service_Lifetime\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "DI_Service_Lifetime\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\ASPNet Project\\DI_Service_Lifetime\\DI_Service_Lifetime\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "DI_Service_Lifetime\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T06:49:51.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ASPNet Project\\DI_Service_Lifetime\\DI_Service_Lifetime\\Program.cs",
+              "RelativeDocumentMoniker": "DI_Service_Lifetime\\Program.cs",
+              "ToolTip": "D:\\ASPNet Project\\DI_Service_Lifetime\\DI_Service_Lifetime\\Program.cs",
+              "RelativeToolTip": "DI_Service_Lifetime\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T06:41:30.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TransientGuidService.cs",
+              "DocumentMoniker": "D:\\ASPNet Project\\DI_Service_Lifetime\\DI_Service_Lifetime\\Services\\TransientGuidService.cs",
+              "RelativeDocumentMoniker": "DI_Service_Lifetime\\Services\\TransientGuidService.cs",
+              "ToolTip": "D:\\ASPNet Project\\DI_Service_Lifetime\\DI_Service_Lifetime\\Services\\TransientGuidService.cs",
+              "RelativeToolTip": "DI_Service_Lifetime\\Services\\TransientGuidService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T06:34:47.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ScopedGuidService.cs",
+              "DocumentMoniker": "D:\\ASPNet Project\\DI_Service_Lifetime\\DI_Service_Lifetime\\Services\\ScopedGuidService.cs",
+              "RelativeDocumentMoniker": "DI_Service_Lifetime\\Services\\ScopedGuidService.cs",
+              "ToolTip": "D:\\ASPNet Project\\DI_Service_Lifetime\\DI_Service_Lifetime\\Services\\ScopedGuidService.cs",
+              "RelativeToolTip": "DI_Service_Lifetime\\Services\\ScopedGuidService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T06:31:04.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SingletonGuidService.cs",
+              "DocumentMoniker": "D:\\ASPNet Project\\DI_Service_Lifetime\\DI_Service_Lifetime\\Services\\SingletonGuidService.cs",
+              "RelativeDocumentMoniker": "DI_Service_Lifetime\\Services\\SingletonGuidService.cs",
+              "ToolTip": "D:\\ASPNet Project\\DI_Service_Lifetime\\DI_Service_Lifetime\\Services\\SingletonGuidService.cs",
+              "RelativeToolTip": "DI_Service_Lifetime\\Services\\SingletonGuidService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T06:20:16.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ITransientGuidService.cs",
+              "DocumentMoniker": "D:\\ASPNet Project\\DI_Service_Lifetime\\DI_Service_Lifetime\\Services\\ITransientGuidService.cs",
+              "RelativeDocumentMoniker": "DI_Service_Lifetime\\Services\\ITransientGuidService.cs",
+              "ToolTip": "D:\\ASPNet Project\\DI_Service_Lifetime\\DI_Service_Lifetime\\Services\\ITransientGuidService.cs",
+              "RelativeToolTip": "DI_Service_Lifetime\\Services\\ITransientGuidService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T06:17:33.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ISingletonGuidService.cs",
+              "DocumentMoniker": "D:\\ASPNet Project\\DI_Service_Lifetime\\DI_Service_Lifetime\\Services\\ISingletonGuidService.cs",
+              "RelativeDocumentMoniker": "DI_Service_Lifetime\\Services\\ISingletonGuidService.cs",
+              "ToolTip": "D:\\ASPNet Project\\DI_Service_Lifetime\\DI_Service_Lifetime\\Services\\ISingletonGuidService.cs",
+              "RelativeToolTip": "DI_Service_Lifetime\\Services\\ISingletonGuidService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T06:16:56.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IScopedGuidService.cs",
+              "DocumentMoniker": "D:\\ASPNet Project\\DI_Service_Lifetime\\DI_Service_Lifetime\\Services\\IScopedGuidService.cs",
+              "RelativeDocumentMoniker": "DI_Service_Lifetime\\Services\\IScopedGuidService.cs",
+              "ToolTip": "D:\\ASPNet Project\\DI_Service_Lifetime\\DI_Service_Lifetime\\Services\\IScopedGuidService.cs",
+              "RelativeToolTip": "DI_Service_Lifetime\\Services\\IScopedGuidService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T06:16:09.424Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
